@@ -1,1 +1,39 @@
-Welcome to the LG_DX_School_CX wiki!
+# T1 Wiki
+> 프로젝트 진행 과정에서의 각종 문서들을 정리합니다.
+<br>
+`내용은 프로젝트를 진행하며 주기적으로 업데이트 하겠습니다. (@박윤하)`
+<br />
+
+## 목차
+[**Git**](#git)
+<br />
+
+## Git
+### Commit 메시지 컨벤션(규칙)
+#### 1. Commit 메시지의 제목 행은 아래와 같이 작성합니다. <br>
+`(Commit 유형): (Commit 내용 요약)` <br>
+- 제목 행의 commit 유형은 **영어 대문자**로 시작합니다.
+- 제목 행 끝에 마침표를 넣지 않습니다. 
+- 제목 행의 commit 내용 요약은 이해하기 쉽도록 간결하게 작성합니다.
+- 제목 행은 명령문으로 작성합니다.
+`(예) Docs: T1 Wiki 초안 작성`
+- Commit한 사항의 자세한 내용은 본문 행에 작성합니다.
+<br>
+
+#### 2. Commit 유형
+- Feat: 새로운 기능 추가
+- Fix: 오류, 버그 수정
+- Design: UI 디자인 변경
+- Modify: 단순한 코드 수정
+- Delete: 코드 삭제(설명 필요)
+- Remove: 단순 파일 삭제 작업
+- Comment: 주석 추가 및 변경
+- Docs: 문서 수정
+- Test: 테스트 추가, 리팩토링
+- Refactor: 코드 리팩토링
+- Rename: 파일, 폴더명 수정 혹은 이동
+- Chore: 이외 모든 기타 작업 
+- Merge: 변경 사항 설명
+ 
+<br />
+<div id="git"></div>
